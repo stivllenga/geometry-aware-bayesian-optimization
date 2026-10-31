@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+#PBS -j oe
+# Runs one BO trajectory. Resources are requested by the submission script.
+set -euo pipefail
+
+: "${REP:?REP must be set (e.g. 3d_smiles)}"
+: "${NINIT:?NINIT must be set (e.g. 300)}"
+: "${DESIGN:?DESIGN must be set (e.g. 0)}"
+: "${PROJECT_ROOT:?PROJECT_ROOT must be provided by the submit script}"
+
+PYTHON_BIN="${PYTHON_BIN:-python3}"
+RUNNER="${PROJECT_ROOT}/codes/bayesian_optimization/run_bo100_geometry.py"
+INITIAL_DESIGN_ROOT="${INITIAL_DESIGN_ROOT:-${PROJECT_ROOT}/data/initial_designs}"
+OUTPUT_ROOT="${OUTPUT_ROOT:-${PROJECT_ROOT}/results/bayesian_optimization}"
+
+cd "${PROJECT_ROOT}"
+
+echo "BO run: ${REP} | N0=${NINIT} | design=${DESIGN}"
+echo "Host: $(hostname) | started: $(date)"
+
+"${PYTHON_BIN}" "${RUNNER}" \
+  --project-root "${PROJECT_ROOT}" \
+  --initial-design-root "${INITIAL_DESIGN_ROOT}" \
+  --output-root "${OUTPUT_ROOT}" \
+  --representation "${REP}" \
+  --kernel matern52 \
+  --direction minimize \
+  --n-initial "${NINIT}" \
+  --design-id "${DESIGN}" \
+  --n-bo 100 \
+  --refit-every 1 \
+  --target homolumogap \
+  --acquisition-batch 500
+
+echo "Completed: $(date)"
