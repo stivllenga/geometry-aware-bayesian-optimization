@@ -1,7 +1,10 @@
-numpy
-pandas
-scipy
-scikit-learn
-torch
-gpytorch
-botorch
+numpy==2.4.6
+pandas==3.0.5
+rdkit==2026.09.1
+xtb==22.1
+tqdm==4.70.0
+torch==2.13.0
+gpytorch==1.15.2
+botorch==0.18.1
+scipy==1.17.1
+scikit-learn==1.9.0
