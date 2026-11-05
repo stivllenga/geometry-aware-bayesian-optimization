@@ -1,7 +1,7 @@
 # The Geometry of Discovery: How Molecular Coordinates Shape Bayesian Optimization
 
 <p align="center">
-  <img src="figure/fig_1.png" width="680" alt="Comparison of molecular geometry provenance in Bayesian optimization" />
+  <img src="figure/fig_1.png" width="800" alt="Comparison of molecular geometry provenance in Bayesian optimization" />
 </p>
 
 ## Welcome! 👋
