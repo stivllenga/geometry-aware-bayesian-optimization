@@ -1,12 +1,17 @@
 cff-version: 1.2.0
 message: >-
-  If you use this repository in your research, please cite this software.
+  If you use this repository in your research, please cite this code.
   The accompanying paper should also be cited once its publication details are available.
 type: software
 title: "The Geometry of Discovery: How Molecular Coordinates Shape Bayesian Optimization"
 authors:
   - given-names: Stiv
     family-names: Llenga
+  - given-names: Ruth
+    family-names: Misener
+  - given-names: Kim
+    family-names: Jelfs
+
 repository-code: "https://github.com/stivllenga/geometry-aware-bayesian-optimization"
 abstract: >-
   Python code, molecular representations, matched initial designs, and analysis
