@@ -1,4 +1,5 @@
 # The Geometry of Discovery: How Molecular Coordinates Shape Bayesian Optimization
+[![Research data checks](https://github.com/stivllenga/geometry-aware-bayesian-optimization/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/stivllenga/geometry-aware-bayesian-optimization/actions/workflows/tests.yml)
 
 <p align="center">
   <img src="figure/fig_1.png" width="800" alt="Comparison of molecular geometry provenance in Bayesian optimization" />
