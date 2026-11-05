@@ -120,7 +120,7 @@ The BO code expects four descriptor archives in `data/representations/`:
 
 ## Contact
 
-For questions about the code or data, contact **stivllenga@gmail.com**.
+For questions about the code or data, contact **s.llenga@imperial.ac.uk**.
 
 ## Citation
 
