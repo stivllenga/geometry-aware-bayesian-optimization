@@ -18,7 +18,7 @@ The experiments search for molecules with small HOMO–LUMO gaps in a fixed set 
 
 ## ❓ Why This Project?
 
-Molecular representations are usually discussed in terms of what information they encode. Less attention is paid to where their underlying coordinates come from. A molecular descriptor constructed from a generated conformer is not necessarily the same descriptor obtained from a DFT-optimized geometry—even when both describe the same molecule.
+Molecular representations are usually discussed in terms of what information they encode. Less attention is paid to where their underlying coordinates come from. A molecular descriptor constructed from a generated conformer is not necessarily the same descriptor obtained from a DFT-optimized geometry; even when both describe the same molecule.
 
 This study asks a simple question: **does changing the molecular geometry change which molecules Bayesian optimization discovers?**
 
@@ -100,7 +100,7 @@ The BO script uses the shared designs in `data/initial_designs/`, so each SMILES
 
 The five combined CSV files in `results/` contain run summaries, acquisition histories, selected molecules, GP fitting diagnostics, and recorded configurations. They are intended to make the study easier to inspect without downloading thousands of individual checkpoint files.
 
-In the repository snapshot used to prepare these analyses, **233 runs were complete and seven were still marked as running**. The matched analysis includes **113 completed SMILES/DFT pairs**. Incomplete runs are not treated as completed observations.
+The matched analysis includes **113 completed SMILES/DFT pairs**. Incomplete runs are not treated as completed observations.
 
 The figure shown above is a reproducible analysis output; final manuscript figure numbering and artwork may differ.
 
