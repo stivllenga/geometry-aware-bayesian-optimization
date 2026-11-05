@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Notebooks and local editor settings
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+
+# Local environments and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Intermediate and temporary outputs
+*.tmp
+*.tmp.npz
+*.log
+
+# Source datasets and intermediate molecular geometries
+data/raw/
+data/ogb/
+data/processed/*.sdf
+
+# Intermediate xTB batches/checkpoints (not final benchmark arrays)
+data/representations/*_chunks/
+data/representations/4d_checkpoints/
+
+# Raw per-run BO outputs can include thousands of checkpoint files.
+# The five compact results CSVs in results/ are intentionally tracked.
+results/bo_isotropic_m52/
+
+# IMPORTANT: Do not ignore *.npz, data/initial_designs/, data/representations/
+# or results/*.csv. They contain the research inputs and compact outputs.
