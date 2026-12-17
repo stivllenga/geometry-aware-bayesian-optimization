@@ -26,7 +26,7 @@ Official PCQM4Mv2 CSV + train split + DFT SDF
   → the four *_benchmark.npz files (9,969 molecules)
 ```
 
-The original source ZIP includes only `data/processed/pcqm4mv2_benchmark_final.csv`, **not** the official raw PCQM4Mv2 files, filtered pool, intermediate geometries, or final SDF pairs. Scripts for historical filtering and final benchmark assembly were not supplied. Do not treat these stages as a complete end-to-end regeneration of the published pool.
+The sampled data and intermediate geometries are included. See ../../AUDIT.md for alignment and checks.
 
 ## Expected raw inputs
 

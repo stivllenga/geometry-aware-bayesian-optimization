@@ -12,7 +12,7 @@ The project compares two geometry sources—SMILES-derived conformers and DFT-op
 
 ## Molecular representations
 
-The following files are the intended aligned descriptor inputs:
+The following four aligned inputs are included:
 
 | File | Representation | Coordinate source |
 | --- | --- | --- |
@@ -21,9 +21,9 @@ The following files are the intended aligned descriptor inputs:
 | `data/representations/4d_smiles_benchmark.npz` | 4D xTB-derived matrix | SMILES-derived geometry |
 | `data/representations/4d_dft_benchmark.npz` | 4D xTB-derived matrix | DFT-optimised geometry |
 
-Each final benchmark file is expected to contain a descriptor matrix `X` with **9,969 rows** and **1,431 padded features**, together with molecule `ids` aligned to the benchmark CSV. These files are required to rerun Bayesian optimization and to run descriptor-space analyses.
+Each final benchmark file contains a descriptor matrix `X` with **9,969 rows** and **1,431 padded features**, together with molecule `ids` aligned to the benchmark CSV. These files are required to rerun Bayesian optimization and to run descriptor-space analyses.
 
-**Availability check:** Confirm that each descriptor archive is present and valid before describing it as included in a release. If any archive is omitted, make that explicit in the release notes and distinguish analysis-only reproduction from full BO reruns.
+See MATRIX_SHA256SUMS for file hashes. The hashes identify the original CX3 files independently of their filenames.
 
 ## Shared initial designs
 
@@ -53,12 +53,4 @@ The analysis scripts write derived figures and tables to `results/analysis/`.
 
 ## Original source data and redistribution
 
-PCQM4Mv2 is an external dataset. Its official source data, including original split information and DFT geometry files, are not assumed to be redistributed by this repository. Users should obtain any required source files from the original provider and follow its applicable access, citation, and redistribution conditions.
-
-Some intermediate processed files and molecular SDF geometries are not distributed with the repository. Their absence means that complete representation generation cannot be reproduced from this repository alone. See `REPRODUCIBILITY.md` and `codes/representation_generation/README.md` for the exact limitations.
-
-The repository's software license applies to original code as stated in `LICENSE`; it does **not** automatically override licensing or other conditions attached to third-party source data. The licensing status of derived molecular datasets should be reviewed before a public release.
-
-## Before public release
-
-The GitHub repository may remain private while the manuscript is under review. Before making a release or archiving it in Zenodo, verify which processed data and descriptor archives can be shared, and check that all paths, validation checks and file descriptions match the files actually included in that release. Add the paper DOI and Zenodo DOI when they are available; do not cite an unpublished DOI as if it were registered.
+The PCQM4Mv2 subset and supplied DFT geometries come from the Open Graph Benchmark under CC BY 4.0. See [attribution and changes](ATTRIBUTION.md). The complete upstream database and split files are available from OGB. The archive includes the sampled pool, intermediate geometries and four experimental matrices. See [audit guide](AUDIT.md) for the limits of fresh regeneration.

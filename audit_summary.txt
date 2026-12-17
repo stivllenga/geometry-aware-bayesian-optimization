@@ -1,0 +1,18 @@
+                homolumogap                                          heavy_atoms
+                       size      mean    median       min        max        mean
+stage                                                                           
+GFN2-xTB dft              1  3.657210  3.657210  3.657210   3.657210    5.000000
+GFN2-xTB smiles           1  3.167405  3.167405  3.167405   3.167405    9.000000
+SMILES geometry          21  5.704932  5.338874  3.265366   7.714428   14.428571
+element screen            8  6.125963  5.914395  4.889886   8.560702    9.875000
+retained               9969  5.683643  5.570171  0.661237  11.004284   14.135520
+       size      mean    median
+stage                          
+False    31  5.665674  5.338874
+True   9969  5.683643  5.570171
+stage
+retained           497
+GFN2-xTB smiles      1
+SMILES geometry      1
+GFN2-xTB dft         1
+Name: count, dtype: int64

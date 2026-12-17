@@ -54,4 +54,4 @@ results/bo_isotropic_m52/by_target/homolumogap/ei/minimize/
 
 Each run produces `history.csv`, `selected_trajectory.npz`, `status.json`, `summary.csv`, `summary.json`, `fit_diagnostics.json`, `config.json`, and `hyperparameters/refit_*.npz`. The repository's already-exported compact results are the separate `results/*_all_runs.csv` files. Use `codes/data_analysis/export_compact_results.py` to reconstruct those five compact tables from a complete raw-results tree.
 
-Results cannot be reproduced until the actual descriptor archives are supplied. In the uploaded repository ZIP the `data/representations/` files contained no descriptor arrays; this package replaces those invalid placeholders with an explanatory README.
+The four archived descriptor arrays are included. Run the input validator before BO.
