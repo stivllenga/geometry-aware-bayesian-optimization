@@ -82,7 +82,7 @@ Raw trajectories are saved beneath `results/bo_isotropic_m52/`. This directory i
 
 The scripts in `codes/representation_generation/` describe the original stages: selecting the PCQM4Mv2 pool, extracting and ordering DFT structures, generating SMILES-derived conformers with RDKit, building 3D Coulomb matrices, and obtaining 4D descriptors from GFN2-xTB charges and Wiberg bond orders.
 
-Recreating the complete input pool **from the original public dataset** is not yet a one-command procedure. The repository does not distribute all raw source files, intermediate filtering steps, or final geometry SDF pairs. The 4D calculations also depend on compatible native xTB libraries. These inputs and the original filtering/alignment procedure must be supplied and checked before claiming an end-to-end reproduction of the representation-generation pipeline.
+The sampled pool and intermediate SDF files are included. See AUDIT.md for reconstruction instructions and the limits of exact geometry regeneration.
 
 For the published BO comparison, the aligned final benchmark arrays are the required inputs. The complete set of archived run checkpoints is not required for figure replication from the compact results.
 

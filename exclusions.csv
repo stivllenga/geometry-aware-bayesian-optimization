@@ -1,0 +1,32 @@
+pool_index,sdf_position,dataset_index,idx,smiles,homolumogap,stage,evidence,filtered_index,geometry_index,benchmark_index,diagnostic_replay,heavy_atoms
+159,57315,57315,57315,O/N=C/1\CCC[Se]c2c1cccc2,4.889885893485,element screen,Outside original descriptor list: Se (reconstructed rule),,,,,13
+409,139429,139429,139429,O[C@@H](c1ccccc1C)[C@H]1C[N@@]2CC[C@H]1CC2,5.200095683054999,SMILES geometry,Nonfinite historical 3D SMILES vector,408,,,RDKit 2026.09.3: embedding failed after retry,17
+463,160461,160461,160461,C[As](C[Si](Cl)(C)C)C,7.132104021605,element screen,Outside original descriptor list: As (reconstructed rule),,,,,8
+738,248565,248565,248565,[NH]C1=NC2=NC3=N[C]2[C@](N1)(N)NCC3,3.265366206,SMILES geometry,Nonfinite historical 3D SMILES vector,736,,,RDKit 2026.09.3: embedding failed after retry,14
+1238,427672,427672,427672,OC(=N)/C=C\1/C[N@@]2CC[C@H]1CC2,5.25179731465,SMILES geometry,Nonfinite historical 3D SMILES vector,1236,,,RDKit 2026.09.3: embedding failed after retry,12
+1437,496999,496999,496999,CC[S]([C@@H]1CCCC[C@@H]1F)([O])(O)O,7.284487777885001,SMILES geometry,Nonfinite historical 3D SMILES vector,1435,,,RDKit 2026.09.3: UFF angle-bending parameter error,13
+1701,578711,578711,578711,CCN([C@H]1C[N@@]2CC[C@H]1CC2)C1CNC1,7.126661744595,SMILES geometry,Nonfinite historical 3D SMILES vector,1699,,,RDKit 2026.09.3: embedding failed after retry,15
+4164,1406707,1406707,1406707,CC1(C)C[C@H]1N[C@H]1C[N@@]2CC[C@H]1CC2,7.47224633473,SMILES geometry,Nonfinite historical 3D SMILES vector,4162,,,RDKit 2026.09.3: embedding failed after retry,14
+5513,1875856,1875856,1875856,OC[C@H]1[Se][C@@H]([C@@H]([C@@H]1O)O)O,5.940245356415001,element screen,Outside original descriptor list: Se (reconstructed rule),,,,,10
+5514,1875857,1875857,1875857,[SeH]C[C@H]([C@H](C=O)O)O,5.21370137558,element screen,Outside original descriptor list: Se (reconstructed rule),,,,,8
+6034,2044669,2044669,2044669,C1C[N@]2CC[C@@H]1C[C@@H]2c1nccnc1,4.574233826905,SMILES geometry,Nonfinite historical 3D SMILES vector,6030,,,RDKit 2026.09.3: embedding failed after retry,14
+6256,2119397,2119397,2119397,C[C@@H]1CC[C@H]2[C@@H]1[C@@H]1CC[N@]2C1,7.714427661675001,SMILES geometry,Nonfinite historical 3D SMILES vector,6252,,,RDKit 2026.09.3: embedding failed after retry,11
+6442,2178013,2178013,2178013,O=CC[C@H]1C(=O)C[C@@]2(O[C@]1(C)[CH][CH]2)C(C)C,5.72527541452,SMILES geometry,Nonfinite historical 3D SMILES vector,6438,,,RDKit 2026.09.3: embedding failed after retry,16
+6768,2288109,2288109,2288109,CC[C@@H](C(C)C)N[C@H]1C[N@@]2CC[C@H]1CC2,6.979720265325,SMILES geometry,Nonfinite historical 3D SMILES vector,6764,,,RDKit 2026.09.3: embedding failed after retry,15
+7058,2381179,2381179,2381179,CCN(C(=O)CN[C@H]1C[N@@]2CC[C@H]1CC2)CC,6.23684945346,SMILES geometry,Nonfinite historical 3D SMILES vector,7054,,,RDKit 2026.09.3: embedding failed after retry,17
+7401,2498199,2498199,2498199,OCc1ccc2c(c1)[C@]1(C)CC[C@@H](C2)O1,5.5511225502,SMILES geometry,Nonfinite historical 3D SMILES vector,7397,,,RDKit 2026.09.3: embedding failed after retry,15
+7533,2538377,2538377,2538377,C[P]([CH][Ge](C)(C)C)(C)C,5.888543724820001,element screen,Outside original descriptor list: Ge (reconstructed rule),,,,,9
+7650,2580635,2580635,2580635,CCB(C)[B],3.65721015072,GFN2-xTB dft,XTBException: Single point calculation failed: -2- xtb_calculator_singlepoint: Electronic structure method terminated -1- scf: Self consistent charge iterator did not converge,7645,7633,,,5
+7934,2678009,2678009,2678009,CC1CC[Ge](CC1)(C)C,8.560701736730001,element screen,Outside original descriptor list: Ge (reconstructed rule),,,,,9
+8905,3005867,3005867,3005867,CCOC(=O)[C@H]([C@H]1C[N@@]2CC[C@H]1CC2)C#N,5.33887374681,SMILES geometry,Nonfinite historical 3D SMILES vector,8899,,,RDKit 2026.09.3: embedding failed after retry,16
+8917,3012797,3012797,3012797,C[N]C1=CC=CC=[C]1.Br,3.16740521982,GFN2-xTB smiles,XTBException: Single point calculation failed: -2- xtb_calculator_singlepoint: Electronic structure method terminated -1- scf: Self consistent charge iterator did not converge,8911,8898,,,9
+9184,3105310,3105310,3105310,O=C1[C@H](Cl)[C@H]2[CH][CH][C@]([C@H]1C)(O2)C,5.89942827884,SMILES geometry,Nonfinite historical 3D SMILES vector,9178,,,RDKit 2026.09.3: embedding failed after retry,12
+9197,3109476,3109476,3109476,n1ccc(cc1)[Se]c1ccncc1,5.15383632847,element screen,Outside original descriptor list: Se (reconstructed rule),,,,,13
+9337,3153449,3153449,3153449,C[Ge](CS(=O)(=O)Cl)(C)C,6.228686037944999,element screen,Outside original descriptor list: Ge (reconstructed rule),,,,,9
+9404,3173658,3173658,3173658,N#C[C@@]1(C[N@@]2CC[C@H]1CC2)N1CCCC1,6.38379093273,SMILES geometry,Nonfinite historical 3D SMILES vector,9396,,,RDKit 2026.09.3: embedding failed after retry,15
+9482,3196128,3196128,3196128,Clc1c2CCCCCc1ccc2,5.232749345115,SMILES geometry,Nonfinite historical 3D SMILES vector,9474,,,RDKit 2026.09.3: embedding failed after retry,12
+9799,3313018,3313018,3313018,CCC(=O)/C=C\1/C[N@@]2C[C@H]1CC2,4.979683464150001,SMILES geometry,Nonfinite historical 3D SMILES vector,9791,,,RDKit 2026.09.3: embedding failed after retry,12
+9831,3322353,3322353,3322353,CC[C@H]1O[C@]2(CC1=O)C[N@]1C[C@@H]2CC1,5.16472088249,SMILES geometry,Nonfinite historical 3D SMILES vector,9823,,,RDKit 2026.09.3: embedding failed after retry,14
+9866,3332372,3332372,3332372,c1ncc(cn1)N1CC[C@@]2(C1)[C@@H]1CC[N@]2CC1,4.813694015345,SMILES geometry,Nonfinite historical 3D SMILES vector,9858,,,RDKit 2026.09.3: embedding failed after retry,17
+9886,3338193,3338193,3338193,CC(=O)[C@@H]1CC[C@@H](O1)[C@@H]1C[N@@]2CC[C@H]1CC2,5.08308672734,SMILES geometry,Nonfinite historical 3D SMILES vector,9878,,,RDKit 2026.09.3: embedding failed after retry,16
+9964,3365184,3365184,3365184,CCOc1nsnc1[C@H]1C[N@]2C[C@@H]1CCC2,4.525253333815001,SMILES geometry,Nonfinite historical 3D SMILES vector,9956,,,RDKit 2026.09.3: embedding failed after retry,16

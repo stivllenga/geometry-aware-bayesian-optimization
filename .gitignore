@@ -41,3 +41,8 @@ results/bo_isotropic_m52/
 
 # IMPORTANT: Do not ignore *.npz, data/initial_designs/, data/representations/
 # or results/*.csv. They contain the research inputs and compact outputs.
+
+!data/processed/pcqm4mv2_*.sdf
+!data/representations/4d_checkpoints/
+regenerated_designs/
+reconstructed/

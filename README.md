@@ -1,9 +1,15 @@
 # The Geometry of Discovery: How Molecular Coordinates Shape Bayesian Optimization
+ 
+**Reproducibility package v1.1.0** — See [the audit guide](AUDIT.md) for provenance, testing and limitations.
+See [data attribution](ATTRIBUTION.md) and [matrix checksums](MATRIX_SHA256SUMS). Run `sha256sum -c MATRIX_SHA256SUMS` in the unpacked project directory.
+
 [![Research data checks](https://github.com/stivllenga/geometry-aware-bayesian-optimization/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/stivllenga/geometry-aware-bayesian-optimization/actions/workflows/tests.yml)
 
 <p align="center">
   <img src="figure/fig_1.png" width="800" alt="Comparison of molecular geometry provenance in Bayesian optimization" />
 </p>
+
+All four experimental matrices match the Git blob IDs recorded for commit `f4416591`. See [the verification record](MATRIX_GIT_BLOBS.txt).
 
 ## Welcome! 👋
 
@@ -83,7 +89,7 @@ Additional work on convergence, descriptor sensitivity, chemical families, match
 
 The study considers **four representations**, **six initial sample sizes** (20, 100, 300, 500, 800, and 1,000), and **ten matched initial designs** at each size: **240 planned BO runs** in total. Each run uses an isotropic Matérn-5/2 Gaussian process, Log Expected Improvement for minimization, and **100 sequential acquisitions**.
 
-Once the four benchmark descriptor files have been supplied, check the inputs and run an example experiment:
+Check the four included matrices and run an example experiment:
 
 ```bash
 python codes/bayesian_optimization/validate_inputs.py
@@ -117,7 +123,7 @@ The BO code expects four descriptor archives in `data/representations/`:
 4d_dft_benchmark.npz
 ```
 
-**These full descriptor arrays are not included in the supplied repository archive.** They are required to rerun BO or descriptor-space analyses, but not to reproduce the figures based on the compact saved BO results. The representation-generation scripts document how the descriptors were constructed; recreating them from scratch also requires the corresponding molecular geometry files.
+The four historical arrays are included. Read AUDIT.md before regenerating any data.
 
 ## Contact
 

@@ -1,0 +1,4 @@
+deacb7dff19d49a9d6ec11d421e49522f3e82523  data/representations/3d_dft_benchmark.npz
+dca5738a0d5d6c724001aa5362cd49eb2cf1a91a  data/representations/3d_smiles_benchmark.npz
+a92d76cbf88e9dc29bab9366ade0dca80b530c48  data/representations/4d_dft_benchmark.npz
+3af093b4a42a6caf56b5a40b2b98ebb5c7c10a7f  data/representations/4d_smiles_benchmark.npz
