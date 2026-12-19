@@ -1,4 +1,5 @@
 # The Geometry of Discovery: How Molecular Coordinates Shape Bayesian Optimization
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25418050.svg)](https://doi.org/10.5281/zenodo.25418050)
  
 **Reproducibility package v1.1.0** — See [the audit guide](AUDIT.md) for provenance, testing and limitations.
 See [data attribution](ATTRIBUTION.md) and [matrix checksums](MATRIX_SHA256SUMS). Run `sha256sum -c MATRIX_SHA256SUMS` in the unpacked project directory.
