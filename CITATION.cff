@@ -4,6 +4,7 @@ message: >-
   The accompanying paper should also be cited once its publication details are available.
 type: software
 version: "1.1.0"
+doi: "10.5281/zenodo.25418050"
 title: "The Geometry of Discovery: How Molecular Coordinates Shape Bayesian Optimization"
 authors:
   - given-names: Stiv
